@@ -13,6 +13,14 @@
 
 Конфигурация Slic3r: https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini
 
+Start G-code:
+
+```
+G28 home all axes
+G92 X260 Y145 Z0
+G1 Z5 F5000 lift nozzle
+```
+
 IP адрес в локальной сети: http://192.168.1.102 (Octoprint)
 
 Логин: school2016, пароль: fab12shenzhen
