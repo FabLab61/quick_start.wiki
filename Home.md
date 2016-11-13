@@ -30,3 +30,14 @@ IP адрес в локальной сети: http://192.168.1.102 (Octoprint)
 Полезные статьи:
 
 http://fabnews.ru/fablabs/item/ufo/blog/69.html
+
+
+# Одноплатные компьютеры
+
+Raspberry Pi, Banana Pi,  Orange Pi, BeagleBone и т.д.
+
+Запись образа на SD-карточку (в примере это том /dev/sdc)
+
+```
+pv -tpreb 2016-09-23-raspbian-jessie.img | sudo dd of=/dev/sdc bs=64M
+```
