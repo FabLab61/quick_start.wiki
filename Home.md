@@ -41,3 +41,9 @@ Raspberry Pi, Banana Pi,  Orange Pi, BeagleBone и т.д.
 ```
 pv -tpreb 2016-09-23-raspbian-jessie.img | sudo dd of=/dev/sdc bs=64M
 ```
+
+Добавление пользователей
+
+``
+sudo adduser [--home  DIR] user
+```
