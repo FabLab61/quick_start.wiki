@@ -51,6 +51,9 @@ define service {
 }
 ```
 
+Чтобы конфигурация заработала, нужно поместить её в файлик с расширением *.cfg и в директорию, которая прописана в [cfg_dir](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configmain.html#cfg_dir) главного конфига nagios.
+
+
 Замечания по конфигурации:
 
 1. ```host_name``` должен быть FQDN
