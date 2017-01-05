@@ -69,6 +69,11 @@ define service {
 
 Самый основной: https://www.monitoring-plugins.org/
 
+```
+./configure --prefix=/usr/local/nagios
+```
+
+
 ## Полезные ссылки
 
 [Документация](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/toc.html)
