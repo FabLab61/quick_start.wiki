@@ -70,7 +70,7 @@ define service {
 Самый основной: https://www.monitoring-plugins.org/
 
 ```
-./configure --prefix=/usr/local/nagios
+./configure --prefix=/usr/local/nagios --with-cgiurl=/cgi-bin
 ```
 
 
