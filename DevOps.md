@@ -4,6 +4,12 @@
 
 [Исходный код nagios-core](https://github.com/NagiosEnterprises/nagioscore/)
 
+Checkout до определенной версии
+
+```
+git checkout tags/release-4.2.4
+```
+
 Мануалы по компиляции из сорцов: [1](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/quickstart-ubuntu.html)
 [2 (pdf)](https://assets.nagios.com/downloads/nagioscore/docs/Installing_Nagios_Core_From_Source.pdf)
 
