@@ -1,0 +1,34 @@
+# 3д принтер CTC Creator
+
+## Характеристики
+
+* Размеры печати: 225 * 145 * 155mm
+* Точности слоёв: 0.1mm-0.5mm
+* Типы файлов: stl, gcode
+* Диаметр сопла: 0.4mm
+* Диаметр пластика: 1.75mm
+* Расстояние между двумя экструдерами 3.35 см
+
+ПО для работы: [Slic3r](http://slic3r.org/)
+
+Конфигурация Slic3r: https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini
+
+Start G-code:
+
+```
+G28 home all axes
+G92 X260 Y145 Z0
+G1 Z5 F5000 lift nozzle
+```
+
+IP адрес в локальной сети: http://192.168.1.102 (Octoprint)
+
+Логин: school2016, пароль: fab12shenzhen
+
+Можно также загружать файлы g-кода и запускать печать через Telegram-бота @octopi_pavelsr_bot
+
+Полезные статьи:
+
+http://fabnews.ru/fablabs/item/ufo/blog/69.html
+
+
