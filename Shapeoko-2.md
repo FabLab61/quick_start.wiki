@@ -8,7 +8,7 @@ http://www.shapeoko.com/wiki/index.php/Grbl_Configuration
 
 типичные:
 
-``
+```
 $0=87.489
 $1=87.489
 $2=320
@@ -19,4 +19,4 @@ $6=0.1
 $7=0
 $8=9.8
 $9=0.05
-``
+```
