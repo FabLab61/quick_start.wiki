@@ -10,6 +10,12 @@ http://www.shapeoko.com/wiki/index.php/Grbl#Configuring_Grbl
 
 http://www.shapeoko.com/wiki/index.php/Grbl_Configuration
 
+https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino
+
+http://www.shapeoko.com/forum/viewtopic.php?f=3&t=7676&p=60641 - обновление для grbl
+
+http://shapeoko.github.io/Docs/helloworld.html
+
 Моторы которые стоят у нас: SM24HT47-1684B (1.8°Nema 17, 42mm)
 
 Прошивка по умолчанию: GRBL 0.8c
