@@ -1,5 +1,8 @@
 Прошивку для Arduino скачиваем отсюда https://github.com/grbl/grbl
+
 Скетч для сборки и прошивки лежит в ```https://github.com/grbl/grbl/tree/master/grbl/examples/grblUpload```
+
+Для того чтобы Arduino IDE увидела <grbl.h> нужно импортировать исходники в папку libraries Arduino 
 
 Настройки GRBL
 
