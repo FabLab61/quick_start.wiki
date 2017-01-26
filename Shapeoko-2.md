@@ -2,7 +2,7 @@
 
 Скетч для сборки и прошивки лежит в ```https://github.com/grbl/grbl/tree/master/grbl/examples/grblUpload```
 
-Для того чтобы Arduino IDE увидела <grbl.h> нужно импортировать исходники в папку libraries Arduino 
+Для того чтобы Arduino IDE увидела <grbl.h> нужно [импортировать](https://github.com/grbl/grbl/issues/688) исходники в папку libraries Arduino 
 
 Настройки GRBL
 
