@@ -16,6 +16,8 @@ http://www.shapeoko.com/forum/viewtopic.php?f=3&t=7676&p=60641 - обновле�
 
 http://shapeoko.github.io/Docs/helloworld.html
 
+https://github.com/grbl/grbl/wiki/Interfacing-with-Grbl
+
 Моторы которые стоят у нас: SM24HT47-1684B (1.8°Nema 17, 42mm)
 
 Прошивка по умолчанию: GRBL 0.8c
