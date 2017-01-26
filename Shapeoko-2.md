@@ -6,6 +6,8 @@
 http://www.shapeoko.com/wiki/index.php/Grbl#Configuring_Grbl
 http://www.shapeoko.com/wiki/index.php/Grbl_Configuration
 
+Моторы которые стоят у нас: SM24HT47-1684B (1.8°Nema 17, 42mm)
+
 типичные:
 
 ```
