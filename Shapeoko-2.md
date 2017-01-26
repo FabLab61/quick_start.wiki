@@ -12,6 +12,10 @@ http://www.shapeoko.com/wiki/index.php/Grbl_Configuration
 
 Моторы которые стоят у нас: SM24HT47-1684B (1.8°Nema 17, 42mm)
 
+Прошивка по умолчанию: GRBL 0.8c
+
+Скрипт для лёгкой прошивки http://dl.dropbox.com/u/54312401/grbl/grblflash на Linux
+
 типичные:
 
 ```
@@ -26,3 +30,15 @@ $7=0
 $8=9.8
 $9=0.05
 ```
+
+
+(steps/mm x) $0 = 43.74 (steps/mm x)
+$1 = 43.74 (steps/mm y)
+$2 = 320.00 (steps/mm z)
+$3 = 30 (microseconds step pulse)
+$4 = 500.00 (mm/min default feed rate)
+$5 = 500.00 (mm/min default seek rate)
+$6 = 0.10 (mm/arc segment)
+$7 = 28 (step port invert mask. binary = 00011100)
+$8 = 25.00 (acceleration in mm/sec^2)
+$9 = 0.05 (cornering junction deviation in mm)
