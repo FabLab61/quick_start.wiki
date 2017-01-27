@@ -112,7 +112,9 @@ https://github.com/PxT/OctoPrint (экспериментальная верси�
 
 http://flatcam.org/
 
+http://camotics.org/
 
+https://github.com/vlachoudis/bCNC - можно организовать рабочее место на Raspberry PI
 
 
 ## Учебные проекты
