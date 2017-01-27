@@ -100,9 +100,18 @@ http://fabmodules.org/
 
 http://chilipeppr.com/ (работает только с G-кодом, однако может ещё импортировать файлы Eagle, правда только формат текстовой версии, не бинарной)
 
-http://rapid-pcb.com/ (юзал Давид)
+http://xyzbots.com/grblweb.html (для установки на RPi и делания станка сетевым)
+
+http://rapid-pcb.com/ (Подготавливает gerber файл из Eagle к фрезеровке, эту штуку тестил Давид)
 
 http://nraynaud.github.io/webgcode/ (только просмотрщик, симулятор по ходу не работает)
+
+https://github.com/PxT/OctoPrint (экспериментальная версия Octoprint с поддержкой grbl)
+
+### Десктопный софт который протестировал
+
+http://flatcam.org/
+
 
 
 
