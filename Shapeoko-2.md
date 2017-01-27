@@ -1,46 +1,45 @@
-Прошивку для Arduino скачиваем отсюда https://github.com/grbl/grbl
+Руководство по обслуживанию и работе на малом фрезерном станке Shapeoko2
 
-Скетч для сборки и прошивки лежит в ```https://github.com/grbl/grbl/tree/master/grbl/examples/grblUpload```
+## Тех.возможности
 
-Для того чтобы Arduino IDE увидела <grbl.h> нужно [импортировать](https://github.com/grbl/grbl/issues/688) исходники в папку libraries Arduino 
+Размеры рабочего поля: 12x12x2.5 дюйма (~30x30x6 см)
+Возможности: резка и обработка дерева, пластиков, мягких металлов (алюминий, медь), фрезеровка печатных плат
+Предельные размеры листовых материалов: в ширину не более 40 см и толщину не более 6 см
 
-Настройки GRBL
+Электроника:
 
-http://www.shapeoko.com/wiki/index.php/Grbl#Configuring_Grbl
+* Arduino Uno r3 SMD edition
+* grblshield v4 (synthetos.com)
 
-http://www.shapeoko.com/wiki/index.php/Grbl_Configuration
+Шаговики: SM24HT47-1684B (1.8°Nema 17, 42mm)
 
-https://github.com/grbl/grbl/wiki/Flashing-Grbl-to-an-Arduino
+Дизайн станка также открытый: https://github.com/shapeoko/Shapeoko_2
 
-http://www.shapeoko.com/forum/viewtopic.php?f=3&t=7676&p=60641 - обновление для grbl
 
-http://shapeoko.github.io/Docs/helloworld.html
+## Прошивка
 
-https://github.com/grbl/grbl/wiki/Interfacing-with-Grbl
+Shapeoko использует [grbl](https://github.com/grbl/grbl) - открытая прошивка для управления ЧПУ-станками. 
 
-Моторы которые стоят у нас: SM24HT47-1684B (1.8°Nema 17, 42mm)
+grbl имеет следующие отличительные особенности
 
-Прошивка по умолчанию: GRBL 0.8c
+* интерпретирует подмножество G-кодов стандарта [NIST RS274NGC](https://www.nist.gov/node/704046)
+* на момент 27.01.2017 поддерживает ТОЛЬКО 3-х осевые станки, без осей вращения
+* ограниченная поддержка G-кодов: нет переменных, баз данных инструментов, математических операций, циклов, функций
 
-Скрипт для лёгкой прошивки http://dl.dropbox.com/u/54312401/grbl/grblflash на Linux
+[Список поддерживаемых проектом Shapeoko G-кодов с комментариями](http://www.shapeoko.com/wiki/index.php/G-Code)
 
-типичные:
+[Значения кодов ошибок GRBL](https://github.com/grbl/grbl/wiki/Interfacing-with-Grbl)
+
+Прошивка по умолчанию на Shapeoko2: GRBL 0.8c
+
+[Скрипт для лёгкой прошивки на Linux](http://dl.dropbox.com/u/54312401/grbl/grblflash), также положил его в наш [quickstart репозитарий](https://github.com/FabLab61/quick_start) (не забудьте отредактировать местоположение avrdude и адрес серийного порта в grbl.conf)
+
+Настройки по умолчанию на версии 0.8
 
 ```
-$0=87.489
-$1=87.489
-$2=320
-$3=30
-$4=750
-$5=1100
-$6=0.1
-$7=0
-$8=9.8
-$9=0.05
-```
-
-
-(steps/mm x) $0 = 43.74 (steps/mm x)
+Grbl 0.8a
+'$' to dump current settings
+$0 = 43.74 (steps/mm x)
 $1 = 43.74 (steps/mm y)
 $2 = 320.00 (steps/mm z)
 $3 = 30 (microseconds step pulse)
@@ -50,3 +49,41 @@ $6 = 0.10 (mm/arc segment)
 $7 = 28 (step port invert mask. binary = 00011100)
 $8 = 25.00 (acceleration in mm/sec^2)
 $9 = 0.05 (cornering junction deviation in mm)
+```
+
+### Версия 0.9
+
+Что нового в версии 0.9:
+
+* Скорость работы по терминалу повысилась с 9600 до 115200
+* Добавилась возможность контролировать скорость вращения шпинделя
+* Команды исполняются реалтайм, убрана система очередей. Соответственно возможно мгновенно остановить работу
+* Шаговики стали двигаться более плавно (AMASS алгоритм)
+* Среднее увеличение производительности в 2 раза
+* Скорость расчёта G-кода увеличилась в 4 раза
+* Компиляция при помощи Arduino IDE
+* Возможность программно ограничивать рабочее поле
+* Совместимость с контроллерами AVR
+* Поддержка сенсоров открытой двери (очень полезно при адаптации станка для детей)
+* Новый симулятор
+
+Скетч для сборки и прошивки лежит в ```https://github.com/grbl/grbl/tree/master/grbl/examples/grblUpload```
+
+Для того чтобы Arduino IDE увидела <grbl.h> нужно [импортировать](https://github.com/grbl/grbl/issues/688) исходники в папку libraries Arduino 
+
+### Версия 1.0 и выше
+
+Лежит в другом репозитории: https://github.com/gnea/grbl
+
+
+## Необходимый для работы софт
+
+
+
+Списки софта, которые поддерживают GRBL: [1](https://github.com/grbl/grbl/wiki/Using-Grbl) и [2](http://www.shapeoko.com/wiki/index.php/Communication_/_Control) (наиболее полный)
+
+
+## Полезные ссылки
+
+http://shapeoko.github.io/Docs/helloworld.html
+
