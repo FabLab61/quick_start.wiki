@@ -78,9 +78,38 @@ $9 = 0.05 (cornering junction deviation in mm)
 
 ## Необходимый для работы софт
 
+У нас имеется некий проект с разводкой печатной платы (PCB).
+Цепочка действий по изготовлению такова:
 
+1. В программе CAD, в которой мы сконструировали печатную плату, делаем экспорт Gerber файлов.
+1. В специальную программу (листинг есть здесь - http://www.shapeoko.com/wiki/index.php/CAM#PCB) мы кормим Gerber/CAM файлы, настраиваем процесс - например, учитываем тип фрезы, на выходе получаем G-код.
+1. Отправляем G-код в Arduino.
+
+Основных настроек которые потребует указать софт всего пять:
+* скорость резки
+* скорость заглубления
+* величина заглубления
+* скорость перемещения
+* диаметр фрезы
 
 Списки софта, которые поддерживают GRBL: [1](https://github.com/grbl/grbl/wiki/Using-Grbl) и [2](http://www.shapeoko.com/wiki/index.php/Communication_/_Control) (наиболее полный)
+
+[Список софта для просмотра, симуляции о оптимизации](http://www.shapeoko.com/wiki/index.php/Previewing_G-Code)
+
+Отдельно остановимся на софте, который требует для работы только веб-браузер
+
+http://fabmodules.org/
+http://chilipeppr.com/
+http://rapid-pcb.com/ (юзал Давид)
+
+
+
+## Учебные проекты
+
+### Печатные платы
+
+[Программатор FabISP](http://fab.cba.mit.edu/content/projects/fabisp/)
+[Изготовление FabISP на Easel - ](http://fabacademy.org/archives/2015/as/students/wang.tse-kang/week04.html)
 
 
 ## Полезные ссылки
