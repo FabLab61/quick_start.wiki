@@ -14,6 +14,14 @@ pv -tpreb 2016-09-23-raspbian-jessie.img | sudo dd of=/dev/sdc bs=64M
 sudo adduser [--home  DIR] user
 ```
 
+Добавить пользователя к группе (полезно в dialout, docker и т.д)
+
+```
+sudo usermod -aG docker $USER
+```
+
+
+
 Автоподключение к нужной wifi точке
 
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
