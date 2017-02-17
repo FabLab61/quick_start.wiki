@@ -41,3 +41,8 @@ network={
 1) ``ssh-copy-id id@server``
 
 2) ``sshpass`` - требует сохранения пароля в явном виде где-нить в текстовом файлике
+
+
+```
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
