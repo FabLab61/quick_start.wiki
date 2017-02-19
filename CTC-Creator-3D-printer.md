@@ -31,6 +31,8 @@ G92 X260 Y145 Z0
 G1 Z5 F5000 lift nozzle
 ```
 
+### [Repetier Host](https://www.repetier.com/)
+
 
 ## Параметры сети в Фаблабе
 
