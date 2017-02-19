@@ -9,9 +9,15 @@
 * Диаметр пластика: 1.75mm
 * Расстояние между двумя экструдерами 3.35 см
 
-ПО для работы: [Slic3r](http://slic3r.org/)
+## ПО для работы
 
-Конфигурация Slic3r: https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini
+### Octoprint
+
+Как сбросить пароль: https://github.com/foosel/OctoPrint/issues/1063
+
+### [Slic3r](http://slic3r.org/)
+
+[ini файлик с конфигурацией Slic3r](https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini)
 
 Start G-code:
 
@@ -20,6 +26,10 @@ G28 home all axes
 G92 X260 Y145 Z0
 G1 Z5 F5000 lift nozzle
 ```
+
+
+## Параметры сети в Фаблабе
+
 
 IP адрес в локальной сети: http://192.168.1.102 (Octoprint)
 
