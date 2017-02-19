@@ -11,6 +11,10 @@
 
 ## ПО для работы
 
+## Прошивка
+
+В настоящее время на принтер установлена прошивка [Sailfish](http://www.sailfishfirmware.com/) v 7.7 r01432
+
 ### Octoprint
 
 Как сбросить пароль: https://github.com/foosel/OctoPrint/issues/1063
