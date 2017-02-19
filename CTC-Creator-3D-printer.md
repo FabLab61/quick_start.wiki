@@ -27,6 +27,14 @@
 
 Как сбросить пароль если забыл: https://github.com/foosel/OctoPrint/issues/1063
 
+#### Адрес веб-интерфейса Octoprint в локальной сети FabLab
+
+IP адрес: http://192.168.1.102 (или http://octopi.local на Mac и Linux)
+
+Логин: fablab, пароль: fablab
+
+Можно также загружать файлы g-кода и запускать печать через Telegram-бота https://t.me/octopi_pavelsr_bot
+
 ### [Slic3r](http://slic3r.org/)
 
 [ini файлик с конфигурацией Slic3r](https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini)
@@ -42,13 +50,6 @@ G1 Z5 F5000 lift nozzle
 ### [Repetier Host](https://www.repetier.com/)
 
 
-## Адрес Octoprint в локальной сети FabLab
-
-IP адрес: http://192.168.1.102 (или http://octopi.local на Mac и Linux)
-
-Логин: fablab, пароль: fablab
-
-Можно также загружать файлы g-кода и запускать печать через Telegram-бота https://t.me/octopi_pavelsr_bot
 
 
 ## Полезные статьи
