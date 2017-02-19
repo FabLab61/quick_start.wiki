@@ -17,13 +17,21 @@
 
 ### Octoprint
 
-Как сбросить пароль: https://github.com/foosel/OctoPrint/issues/1063
+Подготовка к работе:
+
+1) Установить плагин GPX (транслирует G-код в код, понятный прошивкам Makerbot и Sailfish)
+
+2) Прописать все параметры (размер кроватки, диаметр нити и др.) в профиле принтера
+
+3) Параметры подключения: скорость терминала 115 200 (AUTO скорее всего не будет работать)
+
+Как сбросить пароль если забыл: https://github.com/foosel/OctoPrint/issues/1063
 
 ### [Slic3r](http://slic3r.org/)
 
 [ini файлик с конфигурацией Slic3r](https://github.com/FabLab61/quick_start/blob/master/slic3r_settings.ini)
 
-Start G-code:
+Для корректной работы принтера с осями в стартовом G-коде должны быть эти строчки
 
 ```
 G28 home all axes
