@@ -42,17 +42,15 @@ G1 Z5 F5000 lift nozzle
 ### [Repetier Host](https://www.repetier.com/)
 
 
-## Параметры сети в Фаблабе
+## Адрес Octoprint в локальной сети FabLab
+
+IP адрес: http://192.168.1.102 (или http://octopi.local на Mac и Linux)
+
+Логин: fablab, пароль: fablab
+
+Можно также загружать файлы g-кода и запускать печать через Telegram-бота https://t.me/octopi_pavelsr_bot
 
 
-IP адрес в локальной сети: http://192.168.1.102 (Octoprint)
-
-Логин: school2016, пароль: fab12shenzhen
-
-Можно также загружать файлы g-кода и запускать печать через Telegram-бота @octopi_pavelsr_bot
-
-Полезные статьи:
+## Полезные статьи
 
 http://fabnews.ru/fablabs/item/ufo/blog/69.html
-
-
