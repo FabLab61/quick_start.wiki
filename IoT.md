@@ -2,19 +2,19 @@
 
 Raspberry Pi, Banana Pi,  Orange Pi, BeagleBone и т.д.
 
-Запись образа на SD-карточку (в примере это том /dev/sdc)
+## Запись образа на SD-карточку (в примере это том /dev/sdc)
 
 ```
 unzip -p 2017-01-11-raspbian-jessie.zip | pv -tpreb | sudo dd of=/dev/null bs=64M
 ```
 
-Добавление пользователей
+## Добавление пользователей
 
 ```
 sudo adduser [--home  DIR] user
 ```
 
-Добавить пользователя к группе (полезно в dialout, docker и т.д)
+## Добавить пользователя к группе (полезно в dialout, docker и т.д)
 
 ```
 sudo usermod -aG docker $USER
@@ -22,7 +22,7 @@ sudo usermod -aG docker $USER
 
 
 
-Автоподключение к нужной wifi точке
+## Автоподключение к нужной wifi точке
 
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
@@ -34,7 +34,7 @@ network={
 } 
 ```
 
-Авторизация без утомительного ввода пароля каждый раз
+## Авторизация без утомительного ввода пароля каждый раз
 
 Два варианта:
 
@@ -43,6 +43,19 @@ network={
 2) ``sshpass`` - требует сохранения пароля в явном виде где-нить в текстовом файлике
 
 
+## Генерация ssh ключа
+
 ```
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
+
+
+## Поиск свободных ssh портов на локальном хосте
+
+```
+netstat -ntulp | grep LISTEN
+```
+
+```
+netstat -ntulp | grep LISTEN | grep 80
 ```
