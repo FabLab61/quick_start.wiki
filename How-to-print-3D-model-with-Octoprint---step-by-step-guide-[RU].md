@@ -10,16 +10,16 @@ http://192.168.1.102 (или http://octopi.local на Mac и Linux)
 
 2. Загружаем stl-модельку
 
-[Imgur](http://i.imgur.com/8rbDaRA.png)
+![Imgur](http://i.imgur.com/8rbDaRA.png)
 
 3. Находим загруженную модельку по имени в боковой панели и жмём кнопочку "Slice"
 
-[Imgur](http://i.imgur.com/CGWlpbp.png)
+![Imgur](http://i.imgur.com/CGWlpbp.png)
 
 Для того чтобы не возникало путаницы предлагаю на каждую команду создать свою папку
 
 4. Слайсим встроенным слайсером Cura
 
-[Imgur](http://i.imgur.com/tv3RlGw.png)
+![Imgur](http://i.imgur.com/tv3RlGw.png)
 
 Все настройки оставляем по умолчанию, для упрощения можно выбрать запуск печати сразу после слайсинга
