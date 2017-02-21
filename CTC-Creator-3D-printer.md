@@ -44,8 +44,9 @@ IP адрес: http://192.168.1.102 (или http://octopi.local на Mac и Linu
 ```
 G28 ;home all axes
 G92 X260 Y145 Z0
-G1 Z5 F5000 ;lift nozzle
 ```
+
+В противном случае принтер может печатать в воздухе
 
 ### [Repetier Host](https://www.repetier.com/)
 
