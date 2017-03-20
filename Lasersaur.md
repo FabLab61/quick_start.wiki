@@ -21,3 +21,5 @@ G1 X1 F200
 G0 X-1
 G90
 ```
+
+Запуск: ``cat test_fire_lsa.ngc > /dev/ttyO1``
