@@ -1,5 +1,7 @@
 # Lasersaur
 
+Статья в блоге для начинающих - http://fabnews.ru/fablabs/item/ufo/blog/790.html
+
 Фокус - 76.2 мм
 
 https://ru.aliexpress.com/item/New-ZnSe-Focal-Lens-for-CO2-Laser-Cutting-Engraving-Diament-25mm-FL-76-2-mm-3/1870923343.html
