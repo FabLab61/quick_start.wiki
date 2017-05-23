@@ -69,6 +69,7 @@ netstat -ntulp | grep LISTEN | grep 80
 
 ```
 sudo ln -s /full/path/to/your/file /usr/local/bin/name_of_new_command
+sudo ln -s /root/certbot-auto /usr/local/bin/certbot
 
 ```
 
