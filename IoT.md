@@ -59,3 +59,20 @@ netstat -ntulp | grep LISTEN
 ```
 netstat -ntulp | grep LISTEN | grep 80
 ```
+
+
+## Добавление командыъ
+
+Глобальное решение - симлинк на нужный скрипт в `/usr/local/bin` или в /usr/bin
+
+Например
+
+```
+sudo ln -s /full/path/to/your/file /usr/local/bin/name_of_new_command
+
+```
+
+Для конкретного юзера - редактировать `~/.bashrc`
+
+Альтернатива - использование alias
+
