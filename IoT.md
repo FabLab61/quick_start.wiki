@@ -20,6 +20,10 @@ pv -tpreb | dd bs=4M if=2017-04-10-raspbian-jessie.img of=/dev/sdX
 unzip -p 2017-01-11-raspbian-jessie.zip | pv -tpreb | sudo dd of=/dev/null bs=64M
 ```
 
+dcfldd
+
+
+
 ## Добавление пользователей
 
 ```
