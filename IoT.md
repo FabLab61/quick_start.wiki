@@ -8,6 +8,12 @@ Raspberry Pi, Banana Pi,  Orange Pi, BeagleBone и т.д.
 dd bs=4M if=2017-04-10-raspbian-jessie.img of=/dev/sdX
 ```
 
+C progress bar:
+```
+pv -tpreb | dd bs=4M if=2017-04-10-raspbian-jessie.img of=/dev/sdX
+```
+
+
 Через pipe
 
 ```
@@ -83,3 +89,9 @@ sudo ln -s /root/certbot-auto /usr/local/bin/certbot
 
 Альтернатива - использование alias
 
+
+## Узнать куда подключился com порт
+
+```
+dmesg | grep tty
+```
