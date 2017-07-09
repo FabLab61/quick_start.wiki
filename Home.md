@@ -4,11 +4,11 @@
 
 # Чпу-станки
 
-* Лазерный резчик Lasersaur
-* 3D принтер CTC Creator
-* Малый фрезерный станок Shapeoko2
+* [[Лазерный резчик Lasersaur|Lasersaur]]
+* [[3D принтер CTC Creator|CTC Creator 3D printer]]
+* [[Малый фрезерный станок Shapeoko2|Shapeoko 2]]
 * Режущий плоттер Silhouette Cameo
-* Робо-рука Dobot Magician
+* [Робо-рука Dobot Magician](https://github.com/FabLab61/dobot)
 
 # Ручной инструмент
 
