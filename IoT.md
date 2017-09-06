@@ -114,3 +114,8 @@ sudo ln -s /root/certbot-auto /usr/local/bin/certbot
 ```
 dmesg | grep tty
 ```
+
+## Управление пинами через shell
+
+* [WiringPi](https://projects.drogon.net/raspberry-pi/wiringpi/)
+* [pigpio](http://abyz.co.uk/rpi/pigpio/index.html)
