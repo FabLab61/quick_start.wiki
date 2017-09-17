@@ -119,3 +119,13 @@ dmesg | grep tty
 
 * [WiringPi](https://projects.drogon.net/raspberry-pi/wiringpi/)
 * [pigpio](http://abyz.co.uk/rpi/pigpio/index.html)
+
+
+## VPN
+
+https://github.com/kylemanna/docker-openvpn
+
+https://github.com/jpetazzo/dockvpn
+
+Чтобы vpn подключался автоматически нужно ovpn файл положить в /etc/openvpn
+
