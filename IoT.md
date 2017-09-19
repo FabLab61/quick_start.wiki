@@ -129,3 +129,8 @@ https://github.com/jpetazzo/dockvpn
 
 Чтобы vpn подключался автоматически нужно ovpn файл положить в /etc/openvpn
 
+## Установка переменных окружения
+
+``` OVPN_DATA="ovpn-data-fabmarkt" ```
+
+[Подробнее](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables)
