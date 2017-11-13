@@ -2,6 +2,11 @@
 
 Raspberry Pi, Banana Pi,  Orange Pi, BeagleBone и т.д.
 
+## Питание
+
+Рекомендуется использовать зарядку на 2.5А и AWG20 USB cable
+
+
 ## Запись образа на SD-карточку (в примере это том /dev/sdc)
 
 ```
