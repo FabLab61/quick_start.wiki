@@ -144,3 +144,15 @@ https://github.com/jpetazzo/dockvpn
 ``` OVPN_DATA="ovpn-data-fabmarkt" ```
 
 [Подробнее](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables)
+
+## Запуск Docker на RaspberryPi
+
+Любой образ запустить не получится,только для архитектуры ARM.
+Базовые образы можно найти на:
+
+https://hub.docker.com/r/armhf/
+
+https://github.com/alexellis/docker-arm
+
+
+
