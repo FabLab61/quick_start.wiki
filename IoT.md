@@ -154,5 +154,25 @@ https://hub.docker.com/r/armhf/
 
 https://github.com/alexellis/docker-arm
 
+## Постоянное монтирование диска в /etc/fstab
 
+1. Посмотреть UUID
 
+```
+sudo blkid
+```
+
+2. Создать точку монтирования
+
+```
+sudo mkdir /media/windows
+```
+
+3. Добавить в fstab
+
+Образец
+
+```
+# <file system> <mount point>   <type>  <options>       <dump>  <pass>
+UUID=be35a709-c787-4198-a903-d5fdc80ab2f8  /media/nas  ntfs-3g  auto,users,uid=1000,gid=100,dmask=027,fmask=137,utf8  0  0
+```
