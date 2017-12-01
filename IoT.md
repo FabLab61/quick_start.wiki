@@ -150,7 +150,11 @@ https://github.com/jpetazzo/dockvpn
 Любой образ запустить не получится,только для архитектуры ARM.
 Базовые образы можно найти на:
 
-https://hub.docker.com/r/armhf/
+https://hub.docker.com/r/resin (единственный образ с работающей из коробки wiringpi)
+
+https://hub.docker.com/r/armhf/ (old)
+
+https://hub.docker.com/u/arm32v6/
 
 https://github.com/alexellis/docker-arm
 
