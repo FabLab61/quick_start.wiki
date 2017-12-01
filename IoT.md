@@ -158,6 +158,14 @@ https://hub.docker.com/u/arm32v6/
 
 https://github.com/alexellis/docker-arm
 
+## Запуск docker-compose на Raspberry PI
+
+```
+sudo apt-get -y install python-pip
+sudo pip install docker-compose
+```
+
+
 ## Постоянное монтирование диска в /etc/fstab
 
 1. Посмотреть UUID
